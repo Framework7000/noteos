@@ -11,7 +11,7 @@
 
 | You say | NoteOS writes |
 | --- | --- |
-| Kal subah 8 baje papa ko call karna hai aur doodh lana hai | Call Papa (tomorrow, 8 am) and Bring milk (tomorrow) |
+| Kal subah 8 baje papa ko call karna hai, aur haan doodh bhi lana hai | Call Papa (tomorrow, 8 am) and Bring milk (tomorrow) |
 | Roz subah 6 baje running | Running (every day, 6 am) |
 | Friday tak project report likhni hai | Write the project report (till Friday) |
 | Call the bank on Monday at 11 | Call the bank (Monday, 11 am) |
