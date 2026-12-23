@@ -1,0 +1,4 @@
+engine.js and engine.pack: Bergamot Translator, https://github.com/browsermt/bergamot-translator (npm @browsermt/bergamot-translator 0.4.9), Mozilla Public License 2.0.
+model.pack, lex.pack, vocab.pack: Hindi to English model from Firefox Translations by Mozilla, https://github.com/mozilla/firefox-translations-models and https://github.com/mozilla/translations, Mozilla Public License 2.0.
+The files are unchanged, only compressed with gzip. License text: https://www.mozilla.org/MPL/2.0/
+words.txt: the whole words found in that model’s vocabulary.
