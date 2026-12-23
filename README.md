@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.png" width="96" alt="NoteOS logo: a wooden boat on a river at sunrise"></p>
+<p align="center"><img src="logo.png" width="96" alt="NoteOS logo: a letter N that ends in an orange tick, over water"></p>
 <h1 align="center">NoteOS: say it in Hindi, get your to-do list in English</h1>
 
 <p align="center">A free voice to-do list for Android and the web. Talk in Hindi, Hinglish or English, and every task is written in clear English with its day and time. No ads. No account needed.</p>
