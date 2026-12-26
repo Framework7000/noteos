@@ -5,7 +5,7 @@
 
 <p align="center"><a href="https://noteos-todo.vercel.app/app"><b>Get the Android app</b></a> &nbsp;·&nbsp; <a href="https://noteos-todo.vercel.app/web"><b>Use it in your browser</b></a> &nbsp;·&nbsp; <a href="https://noteos-todo.vercel.app/say">What you can say</a></p>
 
-![NoteOS on five phones: today's tasks, listening in Hindi, the question panel, the month plan and the day summary](screens.png)
+![NoteOS on five phones: today's tasks, listening in Hindi, an urgent alarm with a shark, a friend's list and the Christmas look](screens.png)
 
 ## What you say and what it writes
 
@@ -18,14 +18,19 @@
 
 ## Why people use it
 
-- **It understands how you talk.** Several tasks in one breath, days, times, repeats and date ranges.
+- **It hears you right.** Two small speech engines on your phone, one for Hindi and one for English, listen together and each word is written in the language you used. No internet needed, and the sound never leaves the phone.
+- **It understands how you talk.** Tell it the whole story and it finds the few real tasks, with their days, times and repeats. It shows them to you before it saves them.
 - **It asks for what you forgot.** If you didn't say the day, the time or the event, a small picture panel asks. "Not sure" is a fine answer.
 - **It shows the month.** Long jobs are bars you can pull, so you see where work overlaps. An event gets its own colour and its work sits under it.
-- **It reminds you.** At the time you said, in the morning, and when something is left.
+- **It wakes you.** An alarm on a task rings in your theme, also when the phone is locked. Urgent ones bring the shark.
+- **You do it together.** Invite a friend with one link, see each other's ticks live, send a task, race for the week.
+- **Your week becomes a story.** A short recap with a score and a new title every time.
+- **It reads your notes.** Tasks from a photo, a PDF or a document.
+- **It sits on your home screen.** Today's list as a widget, with ticks and a mic.
 - **It works offline** and matches your phone with the website when you're back.
-- **It looks alive.** Seven moving places whose sky follows the real sunrise and sunset.
+- **It looks alive.** Eight moving places whose sky follows the real sunrise and sunset, each with a small pet.
 
-Hindi becomes English on your own device, with Mozilla's open translation model.
+Speech is written down on the phone with [IndicConformer](https://github.com/AI4Bharat/IndicConformerASR) by AI4Bharat (MIT License) for Hindi and [a small Conformer](https://huggingface.co/nvidia/stt_en_conformer_ctc_small) by NVIDIA (CC BY 4.0) for English, both rounded to 4 bits and run by NoteOS's own engine. Hindi becomes English on your own device too, with Mozilla's open translation model.
 
 ## Install on Android
 
@@ -33,7 +38,7 @@ Hindi becomes English on your own device, with Mozilla's open translation model.
 2. Open the file. If your phone asks, allow installs from your browser.
 3. Tap Install, then Open.
 
-Android 8 or newer. After that, new screens arrive by themselves.
+Android 8 or newer. After that, new screens arrive by themselves. When there's a new app, NoteOS tells you.
 
 **iPhone, Mac, Windows or Linux:** open [noteos-todo.vercel.app/web](https://noteos-todo.vercel.app/web) and add it to your home screen or dock.
 
